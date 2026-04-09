@@ -1,0 +1,6 @@
+# 绝对不上传这些
+.env
+venv/
+__pycache__/
+*.pyc
+.DS_Store

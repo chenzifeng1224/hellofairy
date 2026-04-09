@@ -1,0 +1,6 @@
+Flask
+boto3
+botocore
+python-dotenv
+werkzeug
+requests
